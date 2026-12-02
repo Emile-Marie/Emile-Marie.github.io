@@ -32,7 +32,7 @@ Currently in the final year of my PhD, my research primarily focuses on **Comput
 
 The objectives, methodology, and main findings of this research are presented in greater detail in the section dedicated to **[my PhD thesis](https://emile-marie.github.io/projects/phd_thesis_project)**.
 
-This work has also led to the preparation of a **scientific paper for the journal *Combustion and Flame***, which can be found **[here](https://emile-marie.github.io/publications/)**.
+This work has also led to the preparation of a **scientific paper for the journal *Combustion and Flame***, which can be found **[here](https://www.sciencedirect.com/science/article/abs/pii/S001021802600670X)**.
 
 As I approach the completion of my PhD, I aim to continue my career in scientific research, further developing my expertise in **combustion, computational fluid dynamics, and reactive flow modeling**. With this goal in mind, I am currently **seeking a postdoctoral research position** where I can apply my knowledge and experience while exploring new scientific challenges.
 
