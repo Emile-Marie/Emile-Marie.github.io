@@ -23,7 +23,7 @@ My PhD research focuses on **Computational Fluid Dynamics (CFD) applied to react
 **Laboratory:** [CERFACS](https://cerfacs.fr/en/home/)  
 **Institution:** MEGeP  
 **Period:** 2023 – 2026  
-**Supervisors:** Thierry Poinsot – Nicolas Bertier  
+**Supervisors:** [Thierry Poinsot](mailto:poinsot@cerfacs.fr) – [Nicolas Bertier](mailto:Nicolas.Bertier@onera.fr)  
 **Thesis title:** Theoretical analysis of diffusion flames and development of a Large Eddy Simulation model for turbulent hydrogen diffusion flames
 
 
